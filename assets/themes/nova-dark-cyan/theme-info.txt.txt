@@ -1,0 +1,15 @@
+NOVA FIRMWARE
+THEME: DARK CYAN
+
+Background: #000000
+Primary: #00FFFF
+Secondary: #003B5C
+Text: #FFFFFF
+Highlight: #00FFFF
+Border: #007F9F
+
+STYLE:
+Dark futuristic interface
+Cyan highlights
+Clean readable text
+Minimal visual design
